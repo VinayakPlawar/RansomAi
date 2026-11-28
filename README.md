@@ -25,31 +25,27 @@
 ## 🧭 Navigation
 
 <table>
-<tr>
-<td align="center"><a href="#-overview">📖 Overview</a></td>
-<td align="center"><a href="#-problem-statement">⚠️ Problem</a></td>
-<td align="center"><a href="#-objectives">🎯 Objectives</a></td>
-</tr>
-<tr>
-<td align="center"><a href="#-key-features">⚡ Features</a></td>
-<td align="center"><a href="#-system-architecture">🏗️ Architecture</a></td>
-<td align="center"><a href="#-detection-workflow">🔄 Workflow</a></td>
-</tr>
-<tr>
-<td align="center"><a href="#-machine-learning-model">🧠 AI Model</a></td>
-<td align="center"><a href="#-risk-assessment">🚨 Risk Assessment</a></td>
-<td align="center"><a href="#-technology-stack">🛠️ Tech Stack</a></td>
-</tr>
-<tr>
-<td align="center"><a href="#-project-structure">📂 Structure</a></td>
-<td align="center"><a href="#-installation">⚙️ Installation</a></td>
-<td align="center"><a href="#-execution">▶️ Execution</a></td>
-</tr>
-<tr>
-<td align="center"><a href="#-testing">🧪 Testing</a></td>
-<td align="center"><a href="#-limitations">⚠️ Limitations</a></td>
-<td align="center"><a href="#-future-scope">🚀 Future Scope</a></td>
-</tr>
+  <tr>
+    <td align="center"><a href="#-overview">📖 Overview</a></td>
+    <td align="center"><a href="#-problem-statement">⚠️ Problem</a></td>
+    <td align="center"><a href="#-objectives">🎯 Objectives</a></td>
+    <td align="center"><a href="#-key-features">⚡ Features</a></td>
+    <td align="center"><a href="#-system-architecture">🏗️ Architecture</a></td>
+  </tr>
+  <tr>
+    <td align="center"><a href="#-detection-workflow">🔄 Workflow</a></td>
+    <td align="center"><a href="#-machine-learning-model">🧠 AI Model</a></td>
+    <td align="center"><a href="#-risk-assessment">🚨 Risk Assessment</a></td>
+    <td align="center"><a href="#-technology-stack">🛠️ Tech Stack</a></td>
+    <td align="center"><a href="#-project-structure">📂 Structure</a></td>
+  </tr>
+  <tr>
+    <td align="center"><a href="#-installation">⚙️ Installation</a></td>
+    <td align="center"><a href="#-execution">▶️ Execution</a></td>
+    <td align="center"><a href="#-testing">🧪 Testing</a></td>
+    <td align="center"><a href="#-limitations">⚠️ Limitations</a></td>
+    <td align="center"><a href="#-future-scope">🚀 Future Scope</a></td>
+  </tr>
 </table>
 
 ---
