@@ -14,7 +14,9 @@
 
 </div>
 
-
+<div align="center">
+  <img src="assets/banner.png" width="100%" alt="RansomAi Banner">
+</div>
 
 A defensive, enterprise-grade cybersecurity endpoint security application that uses Machine Learning and behavioral telemetry to detect ransomware activity in real-time and trigger automated process-level mitigation.
 
