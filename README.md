@@ -1,18 +1,20 @@
 <div align="center">
 
-# 🛡️ AI RANSOMWARE DEFENSE
+# 🛡️ RansomAi
 
-### Detection & Response System
+### AI-Powered Ransomware Detection & Response System
 
 *Monitor. Analyze. Detect. Respond.*
 
-![Python](https://img.shields.io/badge/Python-3.11+-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![Machine Learning](https://img.shields.io/badge/Machine_Learning-Random_Forest-8A2BE2?style=for-the-badge)
-![Platform](https://img.shields.io/badge/Platform-Windows-0078D6?style=for-the-badge&logo=windows&logoColor=white)
-![Security](https://img.shields.io/badge/Domain-Cybersecurity-00C853?style=for-the-badge)
-![Status](https://img.shields.io/badge/Status-In_Development-orange?style=for-the-badge)
-
 </div>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/Python-3.11+-3776AB?style=for-the-badge&logo=python&logoColor=white">
+  <img src="https://img.shields.io/badge/Machine_Learning-Random_Forest-8B5CF6?style=for-the-badge">
+  <img src="https://img.shields.io/badge/Platform-Windows-0078D6?style=for-the-badge&logo=windows">
+  <img src="https://img.shields.io/badge/Domain-Cybersecurity-00C853?style=for-the-badge">
+  <img src="https://img.shields.io/badge/Status-In_Development-orange?style=for-the-badge">
+</p>
 
 <div align="center">
   <img src="assets/banner.png" width="100%" alt="RansomAi Banner">
