@@ -1,4 +1,18 @@
-# RansomShield: Autonomous Ransomware Detection & Defense System
+<div align="center">
+
+# 🛡️ AI RANSOMWARE DEFENSE
+
+### Detection & Response System
+
+*Monitor. Analyze. Detect. Respond.*
+
+![Python](https://img.shields.io/badge/Python-3.11+-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![Machine Learning](https://img.shields.io/badge/Machine_Learning-Random_Forest-8A2BE2?style=for-the-badge)
+![Platform](https://img.shields.io/badge/Platform-Windows-0078D6?style=for-the-badge&logo=windows&logoColor=white)
+![Security](https://img.shields.io/badge/Domain-Cybersecurity-00C853?style=for-the-badge)
+![Status](https://img.shields.io/badge/Status-In_Development-orange?style=for-the-badge)
+
+</div>
 
 
 
